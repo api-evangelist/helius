@@ -99,11 +99,12 @@ Everything profiled for Helius is published on APIs.io rather than in this repos
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### AsyncAPI (1)
+#### AsyncAPI (2)
 
 Event-driven and webhook contracts.
 
 - [Helius WebSocket APIs](https://apis.io/asyncapis/helius/helius-asyncapi/)
+- [Helius Webhooks](https://apis.io/asyncapis/helius/helius-webhooks/)
 
 #### Event channels (10)
 
@@ -126,6 +127,43 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Helius Agentic Access](https://apis.io/agentic-access/helius/helius-agentic-access/)
 
+#### JSON Schema (27)
+
+The data models the API reads and writes.
+
+- [AdminApi_ProjectUsageResponse](https://apis.io/schemas/helius/helius-admin-api-project-usage-response/)
+- [EnhancedApi_ActiveListingsRequest](https://apis.io/schemas/helius/helius-enhanced-api-active-listings-request/)
+- [EnhancedApi_ActiveListingsResponse](https://apis.io/schemas/helius/helius-enhanced-api-active-listings-response/)
+- [EnhancedApi_DescribeNftsResponse](https://apis.io/schemas/helius/helius-enhanced-api-describe-nfts-response/)
+- [EnhancedApi_EnhancedTransaction](https://apis.io/schemas/helius/helius-enhanced-api-enhanced-transaction/)
+- [EnhancedApi_MintlistRequest](https://apis.io/schemas/helius/helius-enhanced-api-mintlist-request/)
+- [EnhancedApi_NFTEvent](https://apis.io/schemas/helius/helius-enhanced-api-nftevent/)
+- [EnhancedApi_ParseTransactionsRequest](https://apis.io/schemas/helius/helius-enhanced-api-parse-transactions-request/)
+- [EnhancedApi_QueryNftEventsRequest](https://apis.io/schemas/helius/helius-enhanced-api-query-nft-events-request/)
+- [EnhancedApi_RawTransaction](https://apis.io/schemas/helius/helius-enhanced-api-raw-transaction/)
+- [EnhancedApi_RawTransactionsV1Request](https://apis.io/schemas/helius/helius-enhanced-api-raw-transactions-v1-request/)
+- [EnhancedApi_RawTransactionsV1Response](https://apis.io/schemas/helius/helius-enhanced-api-raw-transactions-v1-response/)
+- [EnhancedApi_TokenMetadataResponse](https://apis.io/schemas/helius/helius-enhanced-api-token-metadata-response/)
+- [EnhancedApi_TokensMetadataRequest](https://apis.io/schemas/helius/helius-enhanced-api-tokens-metadata-request/)
+- [EnhancedApi_TokensMetadataRequestV1](https://apis.io/schemas/helius/helius-enhanced-api-tokens-metadata-request-v1/)
+- [EnhancedApi_TokensMetadataResponseV1](https://apis.io/schemas/helius/helius-enhanced-api-tokens-metadata-response-v1/)
+- [PriorityFeeApi_PriorityFeeEstimateRequest](https://apis.io/schemas/helius/helius-priority-fee-api-priority-fee-estimate-request/)
+- [PriorityFeeApi_PriorityFeeEstimateResponse](https://apis.io/schemas/helius/helius-priority-fee-api-priority-fee-estimate-response/)
+- [WalletApi_BalancesResponse](https://apis.io/schemas/helius/helius-wallet-api-balances-response/)
+- [WalletApi_BatchIdentityEntry](https://apis.io/schemas/helius/helius-wallet-api-batch-identity-entry/)
+- [WalletApi_FundingSource](https://apis.io/schemas/helius/helius-wallet-api-funding-source/)
+- [WalletApi_HistoryResponse](https://apis.io/schemas/helius/helius-wallet-api-history-response/)
+- [WalletApi_Identity](https://apis.io/schemas/helius/helius-wallet-api-identity/)
+- [WalletApi_TransfersResponse](https://apis.io/schemas/helius/helius-wallet-api-transfers-response/)
+- [Webhooks_CreateWebhookRequest](https://apis.io/schemas/helius/helius-webhooks-create-webhook-request/)
+- …and 2 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Helius Context](https://apis.io/jsonld/helius/helius-context/)
+
 #### Collections (14)
 
 Postman and Open Collection request collections.
@@ -145,11 +183,31 @@ Postman and Open Collection request collections.
 - [Helius API Catalog Addresses Transfers API](https://apis.io/collections/helius/open-helius-transfers-api/)
 - [Helius API Catalog Addresses Webhooks API](https://apis.io/collections/helius/open-helius-webhooks-api/)
 
-#### Governance rules (1)
+#### Overlays (14)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Helius Addresses Api Phrasing Overlay](https://apis.io/overlays/helius/helius-addresses-api-phrasing-overlay/)
+- [Helius Admin Api Phrasing Overlay](https://apis.io/overlays/helius/helius-admin-api-phrasing-overlay/)
+- [Helius Balances Api Phrasing Overlay](https://apis.io/overlays/helius/helius-balances-api-phrasing-overlay/)
+- [Helius Funding Api Phrasing Overlay](https://apis.io/overlays/helius/helius-funding-api-phrasing-overlay/)
+- [Helius Helius Api Catalog Api Phrasing Overlay](https://apis.io/overlays/helius/helius-helius-api-catalog-api-phrasing-overlay/)
+- [Helius History Api Phrasing Overlay](https://apis.io/overlays/helius/helius-history-api-phrasing-overlay/)
+- [Helius Identity Api Phrasing Overlay](https://apis.io/overlays/helius/helius-identity-api-phrasing-overlay/)
+- [Helius Nfts Api Phrasing Overlay](https://apis.io/overlays/helius/helius-nfts-api-phrasing-overlay/)
+- [Helius Sender Api Phrasing Overlay](https://apis.io/overlays/helius/helius-sender-api-phrasing-overlay/)
+- [Helius Tokens Api Phrasing Overlay](https://apis.io/overlays/helius/helius-tokens-api-phrasing-overlay/)
+- [Helius Transactions Api Phrasing Overlay](https://apis.io/overlays/helius/helius-transactions-api-phrasing-overlay/)
+- [Helius Transfers Api Phrasing Overlay](https://apis.io/overlays/helius/helius-transfers-api-phrasing-overlay/)
+- [Helius Webhooks Api Certification Overlay](https://apis.io/overlays/helius/helius-webhooks-api-certification-overlay/)
+- [Helius Webhooks Api Phrasing Overlay](https://apis.io/overlays/helius/helius-webhooks-api-phrasing-overlay/)
+
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Helius — asyncapi rules](https://apis.io/rules/helius/helius-asyncapi-spectral-rules/)
+- [Helius API Rules](https://apis.io/rules/helius/helius-rules/)
 
 #### Security (3)
 
@@ -182,24 +240,32 @@ What the API costs to run, by operation.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.helius.dev/)
+- [Documentation](https://www.helius.dev/docs)
+- [Getting started](https://www.helius.dev/docs/quickstart)
+- [API reference](https://www.helius.dev/api/llms.txt)
+- [Pricing](https://www.helius.dev/pricing)
+- [Sign up](https://dashboard.helius.dev/signup)
 - [Support](https://www.helius.dev/contact)
 - [Blog](https://www.helius.dev/blog)
+- [Terms of service](https://www.helius.dev/terms)
+- [Privacy policy](https://www.helius.dev/privacy)
 - [GitHub](https://github.com/helius-labs)
+- [Status](https://status.helius.dev/)
 
 ## API Evangelist rating
 
-**Kin Score 31.0** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 34.8** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 57.6 |
+| Discoverability | 73.2 |
+| Contract quality | 65.5 |
 | Contract governance | 13.6 |
-| Operational transparency | 10.5 |
+| Operational transparency | 21.4 |
 | Developer ergonomics | 28.6 |
-| Access clarity | 7.9 |
+| Access clarity | 6.4 |
 
-**Agent readiness 30.7** — agent-ready
+**Agent readiness 35.9** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -210,18 +276,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | verified |
-| OpenAPI Examples | partial |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | near-conformant (partial credit) |
 | Dry Run Mode | — |
 | Delegated Identity | — |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 17.6** — Horizontal (data, software, accessibility, platform)
 
