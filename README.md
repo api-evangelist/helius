@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Helius is a Solana developer platform offering Solana JSON-RPC, the Digital Asset Standard (DAS) API for NFTs/tokens, Enhanced Transactions, Webhooks, LaserStream gRPC streaming, Sender (transaction routing), Photon RPC, and Dedicated Nodes.
+Helius is a Solana developer platform offering Solana JSON-RPC, the Digital Asset Standard (DAS) API for NFTs/tokens, Enhanced Transactions, Webhooks, LaserStream gRPC streaming, Sender (transaction routing), Photon RPC, and Dedicated Nodes. Helius provides a leading developer platform for Solana, delivering high‑performance RPC nodes, real‑time streaming, and tools for building on‑chain applications, as described on its About page.
 
 **Areas:** Web3 · Blockchain · Solana · RPC · DAS · Streams · Real-Time · A2A
 
@@ -127,16 +127,18 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Helius Agentic Access](https://apis.io/agentic-access/helius/helius-agentic-access/)
 
-#### JSON Schema (27)
+#### JSON Schema (29)
 
 The data models the API reads and writes.
 
 - [AdminApi_ProjectUsageResponse](https://apis.io/schemas/helius/helius-admin-api-project-usage-response/)
 - [EnhancedApi_ActiveListingsRequest](https://apis.io/schemas/helius/helius-enhanced-api-active-listings-request/)
 - [EnhancedApi_ActiveListingsResponse](https://apis.io/schemas/helius/helius-enhanced-api-active-listings-response/)
+- [EnhancedApi_BalancesResponse](https://apis.io/schemas/helius/helius-enhanced-api-balances-response/)
 - [EnhancedApi_DescribeNftsResponse](https://apis.io/schemas/helius/helius-enhanced-api-describe-nfts-response/)
 - [EnhancedApi_EnhancedTransaction](https://apis.io/schemas/helius/helius-enhanced-api-enhanced-transaction/)
 - [EnhancedApi_MintlistRequest](https://apis.io/schemas/helius/helius-enhanced-api-mintlist-request/)
+- [EnhancedApi_NamesResponse](https://apis.io/schemas/helius/helius-enhanced-api-names-response/)
 - [EnhancedApi_NFTEvent](https://apis.io/schemas/helius/helius-enhanced-api-nftevent/)
 - [EnhancedApi_ParseTransactionsRequest](https://apis.io/schemas/helius/helius-enhanced-api-parse-transactions-request/)
 - [EnhancedApi_QueryNftEventsRequest](https://apis.io/schemas/helius/helius-enhanced-api-query-nft-events-request/)
@@ -154,9 +156,7 @@ The data models the API reads and writes.
 - [WalletApi_FundingSource](https://apis.io/schemas/helius/helius-wallet-api-funding-source/)
 - [WalletApi_HistoryResponse](https://apis.io/schemas/helius/helius-wallet-api-history-response/)
 - [WalletApi_Identity](https://apis.io/schemas/helius/helius-wallet-api-identity/)
-- [WalletApi_TransfersResponse](https://apis.io/schemas/helius/helius-wallet-api-transfers-response/)
-- [Webhooks_CreateWebhookRequest](https://apis.io/schemas/helius/helius-webhooks-create-webhook-request/)
-- …and 2 more published on APIs.io
+- …and 4 more published on APIs.io
 
 #### JSON-LD (1)
 
